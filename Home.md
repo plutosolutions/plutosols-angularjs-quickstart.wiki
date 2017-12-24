@@ -1,1 +1,1 @@
-Welcome to the plutosols-angularjs-quickstart wiki!
+Angular JS Quick Start
